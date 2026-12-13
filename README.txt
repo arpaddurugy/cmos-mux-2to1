@@ -95,7 +95,7 @@ SKILLS DEMONSTRATED
 AUTHOR
 ------
 Durugy Árpád - Telecommunications student, Technical University of Cluj-Napoca
-LinkedIn: https://www.linkedin.com/in/durugy-%C3%A1rp%C3%A1d-633156245/
+LinkedIn: https://www.linkedin.com/in/durugyarpad/
 Email:    arpaddurugy@gmail.com
  
 University project, Systems with Digital Integrated Circuits, 2025/2026.
